@@ -17,6 +17,7 @@ A collection of operational research and optimisation problems implemented in Py
 | [Sample average approximation (penalty example)](problems/sample_average_approximation) | Stochastic programming, MIP | Gurobi, SciPy |
 | [Separation problem (classification)](problems/separation_problem) | LP, SOCP | Gurobi |
 | [Truss topology design](problems/truss_design) | SDP | CVXPY |
+| [Two-stage stochastic programming (penalty roster)](problems/two_stage_stochastic_programming) | Two-stage stochastic MIP | Gurobi |
 
 ## Repository layout
 
