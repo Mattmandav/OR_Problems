@@ -14,6 +14,7 @@ A collection of operational research and optimisation problems implemented in Py
 | [Maximum cut](problems/max_cut) | MIP, SDP relaxation | Gurobi, CVXPY |
 | [Minimum volume enclosing ellipsoid](problems/minimum_volume_ellipsoid) | Convex (log-det) | CVXPY, Gurobi |
 | [Robust optimisation via sum of largest eigenvalues](problems/robust_optimisation) | SDP | CVXPY |
+| [Sample average approximation (penalty example)](problems/sample_average_approximation) | Stochastic programming, MIP | Gurobi, SciPy |
 | [Separation problem (classification)](problems/separation_problem) | LP, SOCP | Gurobi |
 | [Truss topology design](problems/truss_design) | SDP | CVXPY |
 
